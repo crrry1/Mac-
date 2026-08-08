@@ -1187,7 +1187,7 @@ Awesome Mac
 
 ### メニューバーツール
 
-* [Agent Island](https://github.com/tristan666666/agent-island) - Claude CodeとCodex向けのオープンソースのステータスコンパニオンで、リアルタイムのセッション状態、応答が必要な際の通知、ローカル監視を提供。 [![Open-Source Software][OSS Icon]](https://github.com/tristan666666/agent-island) ![Freeware][Freeware Icon]
+* [Agent Island](https://github.com/tristan666666/agent-island) - Claude、Codex、Gemini、Grok、Cursorに対応し、ローカルのセッション状態、ユーザー対応通知、プロバイダー使用量を表示する無料のオープンソースネイティブコンパニオン。 [![Open-Source Software][OSS Icon]](https://github.com/tristan666666/agent-island) ![Freeware][Freeware Icon]
 * [Anvil](https://anvilformac.com/) - ローカルの静的サイトやRackアプリを手軽に公開できるツール。 ![Freeware][Freeware Icon]
 * [Atoll](https://github.com/Ebullioscopic/Atoll) - ノッチを、メディア操作・ライブアクティビティ・クイックユーティリティをまとめたDynamic Island風ハブに変える。 [![Open-Source Software][OSS Icon]](https://github.com/Ebullioscopic/Atoll)
 * [Bartender](https://www.macbartender.com) - Macのメニューバーアイコンを整理または非表示。
